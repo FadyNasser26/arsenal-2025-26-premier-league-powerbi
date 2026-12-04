@@ -1,0 +1,24 @@
+Standard_Team,ShortName,In_2526,FinalRank_2526,TeamTier_2526,IsTop4_2526,IsTop6_2526,IsArsenal,City,Country,Stadium,Latitude,Longitude,HexColor
+Arsenal,ARS,Yes,1,Top 4,Yes,Yes,Yes,London,England,Emirates Stadium,51.5549,-0.1084,#EF0107
+Manchester City,MCI,Yes,2,Top 4,Yes,Yes,No,Manchester,England,Etihad Stadium,53.4831,-2.2004,#6CABDD
+Manchester United,MUN,Yes,3,Top 4,Yes,Yes,No,Manchester,England,Old Trafford,53.4631,-2.2913,#DA291C
+Aston Villa,AVL,Yes,4,Top 4,Yes,Yes,No,Birmingham,England,Villa Park,52.5092,-1.8848,#670E36
+Liverpool,LIV,Yes,5,5th-6th,No,Yes,No,Liverpool,England,Anfield,53.4308,-2.9608,#C8102E
+Bournemouth,BOU,Yes,6,5th-6th,No,Yes,No,Bournemouth,England,Vitality Stadium,50.7352,-1.8383,#DA291C
+Sunderland,SUN,Yes,7,Mid-Table,No,No,No,Sunderland,England,Stadium of Light,54.9144,-1.3882,#EB172B
+Brighton,BHA,Yes,8,Mid-Table,No,No,No,Brighton,England,Amex Stadium,50.8616,-0.0837,#0057B8
+Brentford,BRE,Yes,9,Mid-Table,No,No,No,London,England,Gtech Community Stadium,51.4907,-0.2886,#E30613
+Chelsea,CHE,Yes,10,Mid-Table,No,No,No,London,England,Stamford Bridge,51.4817,-0.1910,#034694
+Fulham,FUL,Yes,11,Mid-Table,No,No,No,London,England,Craven Cottage,51.4749,-0.2217,#000000
+Newcastle United,NEW,Yes,12,Mid-Table,No,No,No,Newcastle,England,St James' Park,54.9756,-1.6217,#241F20
+Everton,EVE,Yes,13,Mid-Table,No,No,No,Liverpool,England,Hill Dickinson Stadium,53.4267,-3.0017,#003399
+Leeds United,LEE,Yes,14,Mid-Table,No,No,No,Leeds,England,Elland Road,53.7778,-1.5722,#FFCD00
+Crystal Palace,CRY,Yes,15,Bottom 6,No,No,No,London,England,Selhurst Park,51.3983,-0.0855,#1B458F
+Nottingham Forest,NFO,Yes,16,Bottom 6,No,No,No,Nottingham,England,City Ground,52.9400,-1.1328,#DD0000
+Tottenham,TOT,Yes,17,Bottom 6,No,No,No,London,England,Tottenham Hotspur Stadium,51.6042,-0.0662,#132257
+West Ham,WHU,Yes,18,Bottom 6,No,No,No,London,England,London Stadium,51.5387,-0.0166,#7A263A
+Burnley,BUR,Yes,19,Bottom 6,No,No,No,Burnley,England,Turf Moor,53.7890,-2.2302,#6C1D45
+Wolverhampton Wanderers,WOL,Yes,20,Bottom 6,No,No,No,Wolverhampton,England,Molineux Stadium,52.5903,-2.1304,#FDB913
+Leicester,LEI,No,,Relegated 24/25,No,No,No,Leicester,England,King Power Stadium,52.6203,-1.1422,#003090
+Ipswich,IPS,No,,Relegated 24/25,No,No,No,Ipswich,England,Portman Road,52.0544,1.1447,#3A64A3
+Southampton,SOU,No,,Relegated 24/25,No,No,No,Southampton,England,St Mary's Stadium,50.9058,-1.3911,#D71920
